@@ -37,10 +37,15 @@
   - [`article-old-rus.pdf`](out/article-old-rus.pdf)
   - [`article-old-rus.epub`](out/article-old-rus.epub)
   - [`article-old-rus.md`](out/article-old-rus.md)
+  - [`article-old-rus.html`](out/article-old-rus.html)
   - [`article-old-rus.tex`](LaTeX/article-old-rus.tex)
   - [`article-ocr.txt`](article-ocr.txt)
 - **Современный русский**
   - [`article-rus.pdf`](out/article-rus.pdf)
   - [`article-rus.epub`](out/article-rus.epub)
   - [`article-rus.md`](out/article-rus.md)
+  - [`article-rus.html`](out/article-rus.html)
   - [`article-rus.tex`](LaTeX/article-rus.tex)
+
+## Красивая прямая ссылка
+[![View](https://img.shields.io/badge/View-Live-blue)](https://1001bug.github.io/National-and-territorial-features-of-autonomy/)
